@@ -1,0 +1,111 @@
+
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its simple syntax and readability."
+  },
+  {
+    "question": "Who created Python?",
+    "answer": "Python was created by Guido van Rossum and first released in 1991."
+  },
+  {
+    "question": "Is Python easy to learn?",
+    "answer": "Yes! Python is beginner-friendly because it has simple syntax and is easy to read."
+  },
+  {
+    "question": "What is a variable?",
+    "answer": "A variable is a named storage location used to store data in a program."
+  },
+  {
+    "question": "What are Python data types?",
+    "answer": "Common Python data types include integers, floats, strings, booleans, lists, tuples, sets, and dictionaries."
+  },
+  {
+    "question": "What is a list in Python?",
+    "answer": "A list is an ordered and mutable collection that can store multiple items."
+  },
+  {
+    "question": "What is a tuple?",
+    "answer": "A tuple is an ordered collection that cannot be modified after creation."
+  },
+  {
+    "question": "What is a dictionary?",
+    "answer": "A dictionary stores data in key-value pairs."
+  },
+  {
+    "question": "What is a set in Python?",
+    "answer": "A set is an unordered collection of unique elements."
+  },
+  {
+    "question": "What is a function?",
+    "answer": "A function is a reusable block of code designed to perform a particular task."
+  },
+  {
+    "question": "What is a loop?",
+    "answer": "A loop is used to execute a block of code repeatedly."
+  },
+  {
+    "question": "What is a for loop?",
+    "answer": "A for loop iterates over a sequence such as a list, string, or range."
+  },
+  {
+    "question": "What is a while loop?",
+    "answer": "A while loop repeatedly executes code as long as its condition is true."
+  },
+  {
+    "question": "What is object-oriented programming?",
+    "answer": "Object-oriented programming is a programming approach based on classes and objects."
+  },
+  {
+    "question": "What is a class?",
+    "answer": "A class is a blueprint used to create objects in Python."
+  },
+  {
+    "question": "What is an object?",
+    "answer": "An object is an instance of a class that contains data and behavior."
+  },
+  {
+    "question": "What is inheritance?",
+    "answer": "Inheritance allows one class to reuse properties and methods from another class."
+  },
+  {
+    "question": "What is a module?",
+    "answer": "A module is a Python file containing reusable code such as functions, variables, and classes."
+  },
+  {
+    "question": "What is pip?",
+    "answer": "Pip is Python's package installer used to install and manage external libraries."
+  },
+  {
+    "question": "What is a library in Python?",
+    "answer": "A Python library is a collection of reusable modules and functions that help developers perform tasks."
+  },
+  {
+    "question": "What is exception handling?",
+    "answer": "Exception handling allows programs to handle errors using try, except, else, and finally blocks."
+  },
+  {
+    "question": "What is a string?",
+    "answer": "A string is a sequence of characters used to represent text."
+  },
+  {
+    "question": "What is indentation in Python?",
+    "answer": "Indentation refers to spaces at the beginning of a line that define code blocks in Python."
+  },
+  {
+    "question": "What is a virtual environment?",
+    "answer": "A virtual environment is an isolated Python environment that allows each project to manage its own dependencies."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a branch of artificial intelligence that enables computers to learn patterns from data."
+  },
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence (AI) is a branch of computer science that enables machines to perform tasks that normally require human intelligence, such as learning, reasoning, and problem-solving."
+  },
+  {
+    "question": "What is Ai?",
+    "answer": "Artificial Intelligence (AI) is a branch of computer science that enables machines to perform tasks that normally require human intelligence, such as learning, reasoning, and problem-solving."
+  }
+]
